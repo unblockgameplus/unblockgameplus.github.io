@@ -1,6 +1,6 @@
 // Unblocked Games G+ Service Worker
 // Version: 1.0.2
-const CACHE_NAME = 'gplus-cache-1797405849812';
+const CACHE_NAME = 'gplus-cache-1797559588724';
 
 const PRECACHE_ASSETS = [
   '/',

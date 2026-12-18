@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/0bdq4j5g-p7ct.css","style"]
+:HL["/_next/static/chunks/163mgt62vi14o.css","style"]
 :HL["/_next/static/media/0069d14c43d1997c-s.p.380f-mwhk0aej.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"ooze-odyssey","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"games","h":64,"c":"$Q2"}]]
-0:{"b":"lt6007eR2mq6Tph6JgWQz","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"07RWibb62An3R3a1D_y7i","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
